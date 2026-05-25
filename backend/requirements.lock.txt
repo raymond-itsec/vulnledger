@@ -133,7 +133,7 @@ requests==2.34.2
     # via mailjet-rest
 slowapi==0.1.9
     # via -r requirements.txt
-sqlalchemy==2.0.49
+sqlalchemy==2.0.50
     # via
     #   -r requirements.txt
     #   alembic
