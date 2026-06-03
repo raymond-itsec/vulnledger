@@ -1,4 +1,4 @@
-FROM caddy:2.11.3-builder-alpine@sha256:52575959b1eeee9900869325a953d71e4c521ab9102dd5cce07d429ea8246b85 AS builder
+FROM caddy:2.11.4-builder-alpine@sha256:ab1676a9f2ccdb1ca0a1cd565ba2ff9590967c587506aa33bb66e2c9befa22f5 AS builder
 
 # Pin caddy-ratelimit to a specific commit. Without an explicit tag/commit,
 # xcaddy resolves to the latest at build time - a backdoored release would
@@ -7,7 +7,7 @@ FROM caddy:2.11.3-builder-alpine@sha256:52575959b1eeee9900869325a953d71e4c521ab9
 RUN xcaddy build v2.11.3 \
   --with github.com/mholt/caddy-ratelimit@v0.1.0
 
-FROM caddy:2.11.3-alpine@sha256:86deaf5e3d3408a6ccec08fbb79989783dd26e206ae10bcf78a801dc8c9ab794
+FROM caddy:2.11.4-alpine@sha256:251145d731269e9051fd2012e2243eb24b12ef98de4d5a84c27709cb2a17ce3c
 
 USER root
 RUN apk add --no-cache libcap
