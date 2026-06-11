@@ -1,4 +1,4 @@
-FROM python:3.14.5-slim-bookworm@sha256:a3974109d36f164ca70024bc0d0828ac706e4ccda849f8638d879e91f79e90ec
+FROM python:3.15.0b2-slim-bookworm@sha256:47dd905c2c2e0b7061b10310efac799dbef159e407380d5f9d60e745fbea8887
 
 WORKDIR /app
 
