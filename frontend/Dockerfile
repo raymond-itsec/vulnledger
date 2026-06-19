@@ -4,7 +4,7 @@
 #   1. Update .nvmrc (single source of truth for major)
 #   2. Update this FROM line (specific digest + minor for image)
 #   3. Regenerate frontend/package-lock.json against the new Node
-FROM node:24.15-alpine@sha256:d1b3b4da11eefd5941e7f0b9cf17783fc99d9c6fc34884a665f40a06dbdfc94f
+FROM node:24.17-alpine@sha256:156b55f92e98ccd5ef49578a8cea0df4679826564bad1c9d4ef04462b9f0ded6
 
 WORKDIR /app
 
