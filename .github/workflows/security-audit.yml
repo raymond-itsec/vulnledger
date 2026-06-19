@@ -15,7 +15,7 @@ jobs:
   backend-pip-audit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v6
         with:
           python-version: "3.14"
@@ -77,7 +77,7 @@ jobs:
       run:
         working-directory: frontend
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version-file: ".nvmrc"
@@ -157,7 +157,7 @@ jobs:
   frontend-openapi-types:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Build backend image for OpenAPI export
         run: docker build -t vulnledger-backend-openapi ./backend
       - name: Export backend OpenAPI schema
@@ -216,7 +216,7 @@ jobs:
   image-trivy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Build backend image
         run: docker build -t vulnledger-backend-ci ./backend
       - name: Trivy scan backend image (JSON for summary + gating)
